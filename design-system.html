@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOMUD — Design System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap&subset=greek,greek-ext,latin" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .ds-hero{ padding:64px 0 30px; }
+  .ds-section{ padding:30px 0 10px; }
+  .ds-section > h2{ font-size:26px; margin-bottom:6px; }
+  .ds-section > p.muted{ margin-bottom:24px; }
+  .type-row{ display:flex; align-items:baseline; gap:18px; padding:14px 0; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  .type-row code{ color:var(--muted-2); font-size:12px; }
+  .btn-row{ display:flex; gap:14px; flex-wrap:wrap; align-items:center; }
+  .tone-grid{ display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  .tone-card{ background:#fff; border:1px solid var(--line); border-radius:var(--r); padding:22px; }
+  .tone-card h4{ font-size:15px; margin-bottom:8px; }
+  .tone-card.good{ border-left:4px solid var(--green); }
+  .tone-card.avoid{ border-left:4px solid #d6453f; }
+  @media(max-width:600px){ .tone-grid{ grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo logo--stack"><span class="logo__word">NO<b>MUD</b></span><span class="logo__sub">CLEANING SOLUTIONS</span></a>
+    <nav class="nav"><a href="index.html">Greek site</a><a href="en/index.html">English site</a><a href="coffee-broker.html">Product page</a></nav>
+    <div class="header-actions"><span class="pill">Design System v1</span></div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="ds-hero">
+    <div class="eyebrow">Brand & UI Guidelines</div>
+    <h1 class="h-xl" style="margin:14px 0 12px">NOMUD Design System</h1>
+    <p class="lead measure">The visual language behind the NOMUD storefront — premium, clean, professional and built for HORECA decision-makers. Drawn from the brand's charcoal bottle, leaf-green accent and "think green / liquid" identity.</p>
+  </div>
+
+  <!-- Colors -->
+  <section class="ds-section">
+    <h2>1 · Color</h2>
+    <p class="muted">Green carries the brand and all primary actions. Charcoal/ink anchors type and dark sections. Water-blue is a rare accent only.</p>
+    <div class="ds-grid">
+      <div class="swatch"><div class="chip" style="background:#2f9e35"></div><div class="meta"><b>Brand Green</b><code>#2F9E35</code></div></div>
+      <div class="swatch"><div class="chip" style="background:#1f6f26"></div><div class="meta"><b>Green 700</b><code>#1F6F26</code></div></div>
+      <div class="swatch"><div class="chip" style="background:#eaf4e8"></div><div class="meta"><b>Green Soft</b><code>#EAF4E8</code></div></div>
+      <div class="swatch"><div class="chip" style="background:#15181a"></div><div class="meta"><b>Ink</b><code>#15181A</code></div></div>
+      <div class="swatch"><div class="chip" style="background:#2e3531"></div><div class="meta"><b>Charcoal</b><code>#2E3531</code></div></div>
+      <div class="swatch"><div class="chip" style="background:#5e6b64"></div><div class="meta"><b>Muted</b><code>#5E6B64</code></div></div>
+      <div class="swatch"><div class="chip" style="background:#239fd6"></div><div class="meta"><b>Water (accent)</b><code>#239FD6</code></div></div>
+      <div class="swatch"><div class="chip" style="background:#f5f7f4;border-bottom:1px solid var(--line)"></div><div class="meta"><b>Soft BG</b><code>#F5F7F4</code></div></div>
+    </div>
+  </section>
+
+  <!-- Type -->
+  <section class="ds-section">
+    <h2>2 · Typography</h2>
+    <p class="muted">Manrope for display/headings (800), Inter for body and UI. Both carry full Greek glyphs — essential for the bilingual store.</p>
+    <div class="type-row"><span style="font-family:var(--font-display);font-weight:800;font-size:46px;letter-spacing:-.02em">Καθαρή μηχανή</span><code>Display / Manrope 800 / -2% tracking</code></div>
+    <div class="type-row"><span style="font-family:var(--font-display);font-weight:800;font-size:30px">Section heading H2</span><code>clamp 22–30px</code></div>
+    <div class="type-row"><span style="font-family:var(--font-display);font-weight:700;font-size:20px">Card / H3 title</span><code>Manrope 700</code></div>
+    <div class="type-row"><span style="font-size:17px;color:var(--muted)">Body copy — Inter regular 17px, generous line-height for readability behind the bar.</span><code>Inter 400 / 1.6</code></div>
+    <div class="type-row"><span class="eyebrow">Eyebrow / kicker</span><code>Manrope 700 · 12.5px · +16% · uppercase</code></div>
+  </section>
+
+  <!-- Logo -->
+  <section class="ds-section">
+    <h2>3 · Logo</h2>
+    <p class="muted">Wordmark with "MUD" emphasized in green, "CLEANING SOLUTIONS" locked beneath in wide tracking. Works on light and dark.</p>
+    <div class="ds-grid">
+      <div class="ds-block" style="display:grid;place-items:center;padding:40px"><a class="logo logo--stack"><span class="logo__word">NO<b>MUD</b></span><span class="logo__sub">CLEANING SOLUTIONS</span></a></div>
+      <div class="ds-block" style="display:grid;place-items:center;padding:40px;background:var(--ink)"><a class="logo logo--stack"><span class="logo__word" style="color:#fff">NO<b style="color:#5ec45e">MUD</b></span><span class="logo__sub" style="color:#8fa394">CLEANING SOLUTIONS</span></a></div>
+    </div>
+  </section>
+
+  <!-- Buttons -->
+  <section class="ds-section">
+    <h2>4 · Buttons & pills</h2>
+    <div class="ds-block">
+      <div class="btn-row" style="margin-bottom:18px">
+        <button class="btn btn--primary">Primary action</button>
+        <button class="btn btn--dark">Add to cart</button>
+        <button class="btn btn--ghost">Secondary</button>
+        <button class="btn btn--primary btn--lg">Large CTA</button>
+      </div>
+      <div class="btn-row">
+        <span class="pill">Bestseller</span>
+        <span class="pill pill--neutral">Spray</span>
+        <span class="pill">pH-neutral</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Components -->
+  <section class="ds-section">
+    <h2>5 · Core components</h2>
+    <p class="muted">Cards, metrics, benefits, steps and the comparison block all share the same border / radius / shadow system for a consistent, premium feel.</p>
+    <div class="ds-grid" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr))">
+      <div class="metric"><div class="metric__num">up to 75</div><div class="metric__label">uses per bottle</div></div>
+      <div class="benefit" style="padding:22px"><div class="benefit__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c3 4 5 6.5 5 9.5A5 5 0 0 1 7 12.5C7 9.5 9 7 12 3z"/></svg></div><h3 style="font-size:16px">pH-neutral</h3><p style="font-size:13.5px">Liquid formula, no powder.</p></div>
+      <div class="step" style="padding:24px"><div class="step__num">1</div><h3 style="font-size:16px">Prepare</h3><p style="font-size:13.5px">Insert blind filter & dose.</p></div>
+      <div class="trust-chip" style="justify-self:start"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V9l8-5 8 5v11"/></svg></span>HORECA Teams</div>
+    </div>
+  </section>
+
+  <!-- Voice -->
+  <section class="ds-section">
+    <h2>6 · Voice & tone</h2>
+    <p class="muted">Professional, direct, premium. Built for owners, baristas and technicians who value uptime and consistency. Claims stay strictly supportable — Coffee Broker is pH-neutral; no medical or unverified chemical promises.</p>
+    <div class="tone-grid">
+      <div class="tone-card good"><h4>✓ Do</h4><p class="muted">"Clean machine. Better coffee. Fewer breakdowns." · "Prevention costs less than repair." · Concrete, operational benefits.</p></div>
+      <div class="tone-card avoid"><h4>✕ Avoid</h4><p class="muted">Playful consumer tone, exaggerated chemistry claims, medical/health promises, or stock "sparkle" cleaning clichés.</p></div>
+    </div>
+  </section>
+
+  <section class="ds-section" style="padding-bottom:60px">
+    <h2>7 · Spacing & layout</h2>
+    <p class="muted">1200px container · 24px gutter · 96px section rhythm (68px on mobile). Radii: 8 / 14 / 22px. Soft shadows only — premium, never heavy.</p>
+    <div class="btn-row" style="margin-top:14px">
+      <a href="index.html" class="btn btn--primary">Open Greek homepage</a>
+      <a href="en/index.html" class="btn btn--ghost">Open English homepage</a>
+      <a href="coffee-broker.html" class="btn btn--ghost">Open product page</a>
+    </div>
+  </section>
+</div>
+
+<footer class="site-footer">
+  <div class="container"><div class="footer-bottom" style="border-top:1px solid rgba(255,255,255,.08)"><span>© 2026 NOMUD Cleaning Solutions — Design System</span><span>Built for WordPress + WooCommerce</span></div></div>
+</footer>
+</body>
+</html>
